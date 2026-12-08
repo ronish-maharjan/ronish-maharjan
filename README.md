@@ -1,7 +1,7 @@
 <!---Ronish Github Profile---->
 
 <!-- WEATHER-START -->
- >🌤️ Weather: few clouds, 7.12°C
+ >🌤️ Weather: mist, 5.12°C
 <!-- WEATHER-END -->
 
 </br>
