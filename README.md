@@ -1,7 +1,7 @@
 <!---Ronish Github Profile---->
 
 <!-- WEATHER-START -->
- >🌤️ Weather: few clouds, 8.12°C
+ >🌤️ Weather: scattered clouds, 6.12°C
 <!-- WEATHER-END -->
 
 </br>
